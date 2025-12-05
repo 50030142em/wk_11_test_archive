@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "CAdclsBUGVg=",
+  "success": true,
+  "projectFilePath": "H:\\RecordApp-master\\RecordApp-master\\RecordApp\\RecordApp.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\50030142\\.nuget\\packages\\bcrypt.net-next\\4.0.3\\bcrypt.net-next.4.0.3.nupkg.sha512",
+    "C:\\Users\\50030142\\.nuget\\packages\\microsoft.extensions.dependencyinjection\\9.0.9\\microsoft.extensions.dependencyinjection.9.0.9.nupkg.sha512",
+    "C:\\Users\\50030142\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\9.0.9\\microsoft.extensions.dependencyinjection.abstractions.9.0.9.nupkg.sha512"
+  ],
+  "logs": []
+}
